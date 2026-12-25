@@ -1,25 +1,69 @@
 # TensorFlow-Tutorials
-[![Build Status](https://travis-ci.org/nlintz/TensorFlow-Tutorials.svg?branch=master)](https://travis-ci.org/nlintz/TensorFlow-Tutorials)
-[![Codacy Badge](https://api.codacy.com/project/badge/grade/2d3ed69cdbec4249ab5c2f7e4286bb8f)](https://www.codacy.com/app/hunkim/TensorFlow-Tutorials)
 
-Introduction to deep learning based on Google's TensorFlow framework. These tutorials are direct ports of
-Newmu's [Theano Tutorials](https://github.com/Newmu/Theano-Tutorials).
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
 
-***Topics***
-* [Simple Multiplication](00_multiply.py)
-* [Linear Regression](01_linear_regression.py)
-* [Logistic Regression](02_logistic_regression.py)
-* [Feedforward Neural Network (Multilayer Perceptron)](03_net.py)
-* [Deep Feedforward Neural Network (Multilayer Perceptron with 2 Hidden Layers O.o)](04_modern_net.py)
-* [Convolutional Neural Network](05_convolutional_net.py)
-* [Denoising Autoencoder](06_autoencoder.py)
-* [Recurrent Neural Network (LSTM)](07_lstm.py)
-* [Word2vec](08_word2vec.py)
-* [TensorBoard](09_tensorboard.py)
-* [Save and restore net](10_save_restore_net.py)
-* [Generative Adversarial Network](11_gan.py)
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
 
-***Dependencies***
-* TensorFlow 1.0 alpha
-* Numpy
-* matplotlib
+## At a glance
+
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | NO TESTS FOUND |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | NO LOCKFILE |
+| Install + build (this audit) | NOT RUN (no package.json) |
+| Tailwind in dependencies | no |
+
+## Technology stack
+
+
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
+
+## Architecture
+
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
+
+### Request flow
+
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
+
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
+## Run it
+
+```bash
+npm install
+```
+
+Default URL: NOT DOCUMENTED (no -p in scripts)
+
+## Configuration
+
+No environment variables found in code.
+
+
+## Pages
+
+
+## API routes
+
+None found.
+
+## Known gaps
+
+- No tests found.
+- No lockfile: builds are not reproducible.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
+
+## License
+
+Private repository. No licence granted.
